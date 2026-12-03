@@ -1,1 +1,1 @@
-
+`my_photo.png`: photograph of his dog taken by Ashwin Sakthivel on December 2, 2026, at 11:00 a.m. Converted from the supplied WebP to grayscale and resized to 800 x 600 pixels for this project. The PNG preserves the processed pixels losslessly; conversion does not undo any earlier WebP compression.
