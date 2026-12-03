@@ -55,14 +55,6 @@ Open a notebook below, click **Open in Colab**, then choose **Runtime -> Restart
 
 For a local run, use Python 3.12 and install `requirements.txt` in your notebook environment. All six shared mathematical functions are in [`src/compress.py`](src/compress.py). Notebooks 02-05 import them rather than maintaining separate implementations. Figures are saved directly to `figures/`.
 
-To execute all five notebooks in separate fresh kernels and regenerate the figures:
-
-```bash
-python -m pip install -r requirements-dev.txt
-python scripts/verify_notebooks.py
-```
-
-The included GitHub Actions workflow runs the same check on pushes and pull requests. The automated check supplements the final Colab run and outside-person stranger test.
 
 ## Data and references
 
