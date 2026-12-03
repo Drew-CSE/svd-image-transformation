@@ -73,7 +73,7 @@ The included GitHub Actions workflow runs the same check on pushes and pull requ
 
 ## Use of AI tools
 
-Generative AI was used to assist with earlier milestones. For this final milestone, ChatGPT/Codex helped review the assignment and repository, consolidate imports, replace interactive image loading, update notebook explanations, prepare the hero figure and README, and add reproducibility checks. AI assistance does not replace the group's responsibility to review the mathematics, code, numerical results, and written explanations.
+Generative AI was used to assist with earlier milestones. For the final milestone, ChatGPT/Codex helped review the assignment and repository. AI assistance does not replace the group's responsibility to review the mathematics, code, numerical results, and written explanations.
 
 ## About
 
